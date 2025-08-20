@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.profile-card {
+  background-color: hsl(0, 0%, 12%);
+  text-align: center;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 350px;
+}
+
+.profile-img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+h1 {
+  color: hsl(0, 0%, 100%);
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: -10px;
+}
+
+.bio {
+  color: hsl(0, 0%, 100%);
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.social-links button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: hsl(0, 0%, 20%);
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.social-links button:hover {
+  background-color: hsl(75, 94%, 57%);
+  cursor: pointer;
+}
+
+.social-links button a {
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: white;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 1.5rem;
+    max-width: 300px;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  .bio {
+    font-size: 0.8rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .profile-card {
+    max-width: 400px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .profile-card {
+    max-width: 500px;
+    padding: 3rem;
+  }
+}
